@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AI-Techie · Business Overview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0d1117;--sf:#151b24;--sf2:#1b2330;--bd:#263040;--tx:#e8ecf2;--mu:#8995a7;--ac:#5b8cff;--tl:#2fd3b5;--am:#f0b429;--rd:#ef5b6b;--vi:#a78bfa;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f3f5f9;--sf:#fff;--sf2:#eef1f6;--bd:#dde2ea;--tx:#161c27;--mu:#5d6a7e;--ac:#2f62e6;--tl:#0e9f88;--am:#b9830a;--rd:#d63a4c;--vi:#7c5ce0;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 Manrope,system-ui,sans-serif;display:flex;min-height:100vh}
+button,input,select{font:inherit;color:inherit}
+aside{width:230px;background:var(--sf);border-right:1px solid var(--bd);padding:16px 10px;display:flex;flex-direction:column;gap:2px;position:sticky;top:0;height:100vh;overflow:auto;flex:none;transition:width .2s}
+aside.c{width:64px}aside.c .lb,aside.c .brand span{display:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;padding:4px 8px 16px}
+.logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--ac),var(--tl));display:grid;place-items:center;color:#06101f;font-weight:800;flex:none}
+.nv{display:flex;align-items:center;gap:10px;background:none;border:0;padding:8px;border-radius:8px;color:var(--mu);cursor:pointer;text-align:left;width:100%}
+.nv:hover{background:var(--sf2);color:var(--tx)}.nv.on{background:var(--sf2);color:var(--tx);box-shadow:inset 3px 0 var(--ac)}
+.nv i{width:22px;text-align:center;font-style:normal;flex:none}
+main{flex:1;min-width:0;padding:0 22px 40px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--bd)}
+.crumb{color:var(--mu)}.crumb b{color:var(--tx)}
+.sp{flex:1}
+.ctl{background:var(--sf);border:1px solid var(--bd);border-radius:9px;padding:7px 10px}
+.ib{cursor:pointer;position:relative}.ib:hover{border-color:var(--ac)}
+.dot{position:absolute;top:-6px;right:-6px;background:var(--rd);color:#fff;border-radius:9px;font-size:11px;padding:0 5px;font-weight:700}
+.demo{color:var(--am);border:1px solid var(--am);border-radius:20px;padding:3px 10px;font-weight:600;font-size:12px}
+.pop{position:absolute;right:0;top:calc(100% + 8px);width:340px;max-width:88vw;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:8px;box-shadow:0 12px 30px #0006;display:none;z-index:30;max-height:360px;overflow:auto}
+.pop.on{display:block}.pop div{padding:8px;border-radius:8px}.pop div+div{border-top:1px solid var(--bd)}.pop small{color:var(--mu);display:block}
+.sw{position:relative}
+h1{font-size:22px;margin:20px 0 2px}.sub{color:var(--mu);margin:0 0 16px}
+.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:14px}
+.k .t{display:flex;justify-content:space-between;color:var(--mu);font-size:13px}
+.k .v{font-size:23px;font-weight:700;margin:6px 0 2px;letter-spacing:-.3px}
+.up{color:var(--tl)}.dn{color:var(--rd)}.fl{color:var(--mu)}.k small{font-size:12px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px;margin-top:12px}
+.card h3{margin:0 0 2px;font-size:15px}.card p{margin:0 0 10px;color:var(--mu);font-size:12px}
+.ch{height:240px;position:relative}
+.hs{display:grid;grid-template-columns:200px 1fr;gap:18px}
+@media(max-width:760px){.hs{grid-template-columns:1fr}aside{position:fixed;z-index:40;transform:translateX(-100%)}aside.m{transform:none}main{padding:0 12px 40px}}
+.big{font-size:54px;font-weight:700;line-height:1}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;text-align:left;border-bottom:1px solid var(--bd)}th{color:var(--mu);font-weight:500}
+.wi{width:54px;padding:3px 5px;background:var(--sf2);border:1px solid var(--bd);border-radius:6px}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;background:var(--sf2);margin:2px 4px 2px 0}
+.tag.p{color:var(--tl)}.tag.n{color:var(--rd)}.tag.m{color:var(--am)}
+.act div{padding:8px 0;border-bottom:1px solid var(--bd)}.act small{color:var(--mu);display:block}
+.empty{text-align:center;padding:90px 10px}.empty button{margin-top:12px;background:var(--ac);color:#fff;border:0;border-radius:9px;padding:8px 16px;cursor:pointer}
+.tx{overflow-x:auto}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.k{border-top:3px solid var(--kc,var(--ac));background:linear-gradient(180deg,color-mix(in srgb,var(--kc,var(--ac)) 14%,var(--sf)),var(--sf))}
+h2{font-size:18px;margin:28px 0 2px}
+.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.dc{border-top:4px solid var(--dc);background:linear-gradient(180deg,color-mix(in srgb,var(--dc) 10%,var(--sf)),var(--sf))}
+.dh{display:flex;align-items:center;gap:12px}.dh h3{font-size:16px;margin:0}.ring{width:84px;height:84px;flex:none}
+.ms{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.ms div{background:var(--sf2);border-radius:10px;padding:8px}.ms small{color:var(--mu);display:block;font-size:11px}.ms b{font-size:15px}
+.bar{height:7px;background:var(--sf2);border-radius:5px;overflow:hidden;margin:3px 0 10px}.bar i{display:block;height:100%;background:var(--dc);border-radius:5px}
+.pb{display:inline-block;width:80px;height:7px;background:var(--sf2);border-radius:4px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%}
+</style></head><body>
+<aside id="side"><div class="brand"><div class="logo">AI</div><span>AI-Techie</span></div><div id="nav"></div><div class="sp"></div>
+<button class="nv" id="col"><i>«</i><span class="lb">Collapse</span></button></aside>
+<main>
+<header>
+<button class="ctl ib" id="mb" aria-label="Menu" style="display:none">☰</button>
+<div class="crumb">AI-Techie / <b id="bc">Overview</b></div><div class="sp"></div>
+<div class="sw"><input class="ctl" id="q" placeholder="Search clients, projects, invoices" autocomplete="off" style="width:240px;max-width:60vw"><div class="pop" id="qr"></div></div>
+<select class="ctl" id="rg" aria-label="Date range"><option value="today">Today</option><option value="7d">Last 7 days</option><option value="month" selected>This month</option><option value="lm">Last month</option><option value="qt">This quarter</option><option value="yr">This year</option><option value="py">Previous year</option><option value="cu">Custom range</option></select>
+<span id="cus" style="display:none"><input type="date" class="ctl" id="df" value="2026-10-01" max="2026-12-17"> <input type="date" class="ctl" id="dt" value="2026-12-17" max="2026-12-17"></span>
+<span class="demo" title="All figures are generated demo records">Demo mode</span>
+<div class="sw"><button class="ctl ib" id="bell" aria-label="Notifications">🔔<span class="dot" id="bn"></span></button><div class="pop" id="np"></div></div>
+<button class="ctl ib" id="th" aria-label="Switch theme">◐</button>
+<span class="ctl">Owner</span>
+</header>
+<section id="ov">
+<h1>Business overview</h1><p class="sub" id="sub"></p>
+<div class="kp" id="kp"></div>
+<div class="card" style="margin-top:12px"><h3>Business health score</h3><p>Calculated from measurable data using the weights below. Components with no data are left out and the remaining weights are rebalanced, never counted as zero.</p>
+<div class="hs"><div><div class="big" id="hb">–</div><div id="hd" class="fl"></div><div class="ch" style="height:110px;margin-top:10px"><canvas id="c_ht"></canvas></div></div>
+<div><div class="tx"><table id="ht"></table></div><div id="hf" style="margin-top:8px"></div></div></div></div>
+<div class="g2">
+<div class="card"><h3>Revenue vs expenses</h3><p>Invoiced revenue and recorded expenses, excluding GST</p><div class="ch"><canvas id="c_re"></canvas></div></div>
+<div class="card"><h3>Profit and loss</h3><p>Revenue minus expenses (accrual basis)</p><div class="ch"><canvas id="c_pl"></canvas></div></div>
+<div class="card"><h3>Cash flow</h3><p>Actual receipts minus actual payments, GST included</p><div class="ch"><canvas id="c_cf"></canvas></div></div>
+<div class="card"><h3>Department expenses</h3><p>Share of total expenses</p><div class="ch"><canvas id="c_de"></canvas></div></div>
+<div class="card"><h3>Project status</h3><p>Stage of projects in the selected period</p><div class="ch"><canvas id="c_ps"></canvas></div></div>
+<div class="card"><h3>Revenue by client</h3><p>Invoiced revenue, excluding GST</p><div class="ch"><canvas id="c_rc"></canvas></div></div>
+<div class="card"><h3>Department productivity</h3><p>Revenue as % of the department’s monthly target</p><div class="ch"><canvas id="c_dp"></canvas></div></div>
+<div class="card"><h3>Project delivery performance</h3><p>Projects delivered on time and late</p><div class="ch"><canvas id="c_pd"></canvas></div></div>
+</div>
+<h2 id="dsec">Departments</h2><p class="sub">IT / Software, AI / Automation and Sales / Marketing for the selected period. Demo data.</p>
+<div class="dg" id="dg"></div>
+<div class="g2">
+<div class="card"><h3>Department comparison</h3><p>Revenue, expenses and profit</p><div class="ch"><canvas id="c_dc"></canvas></div></div>
+<div class="card"><h3>Performance profile</h3><p>Scores out of 100; gaps mean no data in this period</p><div class="ch"><canvas id="c_dr"></canvas></div></div>
+<div class="card"><h3>Revenue by department over time</h3><p>Invoiced revenue, excluding GST</p><div class="ch"><canvas id="c_dt"></canvas></div></div>
+<div class="card"><h3>Projects by department</h3><p>Stage of each department’s projects</p><div class="ch"><canvas id="c_dps"></canvas></div></div>
+<div class="card"><h3>Expense categories by department</h3><p>Recorded expenses, excluding GST</p><div class="ch"><canvas id="c_dx"></canvas></div></div>
+<div class="card"><h3>Hours logged by employee</h3><p>Coloured by department</p><div class="ch"><canvas id="c_dh"></canvas></div></div>
+</div>
+<div class="card" style="margin-top:12px"><h3>Team performance</h3><p>Target achievement compares tasks completed with expected output, not hours alone.</p><div class="tx"><table id="tm"></table></div></div>
+<div class="card act" style="margin-top:12px"><h3>Recent activity</h3><p>Latest records in the demo database</p><div id="ra"></div></div>
+</section>
+<section id="em" style="display:none"><div class="empty"><h1 id="et"></h1><p class="sub">This module isn’t part of this preview yet. The overview is live; the other sections come in the next build phases.</p><button id="eb">Back to overview</button></div></section>
+</main>
+<script>
+const T="2026-12-17",OPEN=850000;
+const d2=s=>new Date(s+"T00:00:00Z"),iso=d=>d.toISOString().slice(0,10);
+const add=(s,n)=>{const d=d2(s);d.setUTCDate(d.getUTCDate()+n);return iso(d)};
+const diff=(a,b)=>Math.round((d2(b)-d2(a))/864e5);
+const pd=n=>String(n).padStart(2,"0");
+let seed=11;const rnd=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const ri=(a,b)=>Math.floor(a+rnd()*(b-a+1)),pick=a=>a[ri(0,a.length-1)];
+const D=["IT / Software","AI / Automation","Sales / Marketing"],MT=[250000,200000,150000],BU=[260000,200000,130000];
+const CL=["Nimbus Retail","Orbit Logistics","Kavya Foods","Helix Health","Zenith Realty","Pune Motors"];
+const inv=[],pay=[],exp=[],proj=[];let n=1;
+for(let y=2025;y<=2026;y++)for(let m=1;m<=12;m++){const g=1+((y-2025)*12+m)*.012;
+ for(let k=0,c=ri(5,8);k<c;k++){const date=`${y}-${pd(m)}-${pd(ri(1,28))}`;if(date>T)continue;
+  const amt=Math.round(ri(40,200)*1000*g/100)*100,id="INV-"+String(n++).padStart(4,"0"),gst=Math.round(amt*.18),total=amt+gst;
+  inv.push({id,date,due:add(date,30),client:pick(CL),dept:pick([0,0,1,1,2]),amt,gst,total});
+  const r=rnd(),pdt=add(date,ri(8,48));
+  if(pdt<=T){if(r<.78)pay.push({inv:id,date:pdt,amt:total});else if(r<.9)pay.push({inv:id,date:pdt,amt:Math.round(total/2)})}}
+ const E=(d,dept,cat,amt,gst)=>{const date=`${y}-${pd(m)}-${pd(d)}`;if(date<=T)exp.push({date,dept,cat,amt,gst:gst?Math.round(amt*.18):0})};
+ [[0,150000],[1,130000],[2,90000]].forEach(([d,a])=>E(28,d,"Payroll",Math.round(a*(1+m*.004)),0));
+ E(5,0,"Rent",45000,1);for(let k=0;k<ri(2,3);k++)E(ri(2,26),pick([0,1]),"Cloud services",ri(8,40)*1000,1);
+ E(ri(3,20),0,"Software",ri(12,25)*1000,1);E(ri(3,20),2,"Marketing",ri(20,60)*1000*g,1);if(rnd()<.35)E(ri(3,25),pick([0,1]),"Equipment",ri(30,90)*1000,1)}
+const PN=["Storefront rebuild","Support chatbot","Route optimiser","Lead scoring model","Patient portal","Listings CRM","Invoice OCR","Brand campaign","Inventory sync","Analytics suite"];
+const ST=["New Enquiry","Client Discussion","Project Assigned","In Progress","Quality Check","Delivered"];
+for(let i=0;i<30;i++){const start=i<8?add(T,-ri(3,70)):add("2025-01-10",ri(0,680)),due=add(start,ri(35,110)),est=ri(80,400);let deliv=null,st;
+ if(due<add(T,-20)&&rnd()<.88){deliv=add(due,ri(-8,16));if(deliv>T)deliv=null}
+ st=deliv?5:pick(i<8?[0,1,2,3,3,4]:[2,3,3,4]);if(!deliv&&st==5)st=3;
+ proj.push({id:"PRJ-"+String(i+1).padStart(3,"0"),name:PN[i%10]+(i>9?" "+(Math.floor(i/10)+1):""),client:pick(CL),dept:pick([0,0,1,1,2]),start,due,deliv,st,est,act:Math.round(est*(deliv?.85+rnd()*.5:.4+rnd()*.7))})}
+const DC=["#4f8cff","#b06cff","#14d9a6"],KC=["#4f8cff","#ffb020","#14d9a6","#38bdf8","#ff5d73","#b06cff","#6ee7a0","#e879c9","#f59e0b","#14d9a6"],HD=["Aarav Mehta","Neha Kulkarni","Rohan Desai"];
+const EM=[{n:"Aarav Mehta",d:0,r:"Tech Lead",u:1.04,q:1.05},{n:"Isha Patil",d:0,r:"Full-stack Developer",u:.95,q:.98},{n:"Kunal Joshi",d:0,r:"QA Engineer",u:.88,q:.86},{n:"Neha Kulkarni",d:1,r:"ML Engineer",u:1.02,q:1.08},{n:"Vikram Rao",d:1,r:"Automation Engineer",u:.92,q:.95},{n:"Sana Sheikh",d:1,r:"Data Analyst",u:.85,q:.8},{n:"Rohan Desai",d:2,r:"Sales Head",u:.97,q:.92},{n:"Pooja Nair",d:2,r:"Marketing Executive",u:.9,q:1}],EMP=EM.length;
+function empStat(e,days){const wd=Math.max(1,Math.round(days*5/7)),h=Math.round(wd*8*e.u),tasks=Math.round(h/6.5*e.q),tg=Math.max(1,Math.round(wd*8/6.5*.9));return{h,tasks,ach:tasks/tg*100,ot:Math.max(0,h-wd*8)}}
+function deptStats(f,t){const c=calc(f,t),R=[f,t],mo=c.days/30.4,mt=calc(T.slice(0,7)+"-01",T),qt=calc("2026-10-01",T);
+ return D.map((nm,i)=>{const P=proj.filter(p=>p.dept==i&&p.start<=t),dl=proj.filter(p=>p.dept==i&&p.deliv&&inr(p.deliv,R)),E=EM.filter(e=>e.d==i).map(e=>empStat(e,c.days)),rev=c.dRev[i],ex=c.dExp[i],ont=dl.filter(p=>p.deliv<=p.due).length;
+ return{n:nm,i,rev,ex,pf:rev-ex,ne:E.length,act:P.filter(p=>p.st>1&&(!p.deliv||p.deliv>t)).length,comp:dl.length,pen:P.filter(p=>p.st<=1&&!p.deliv).length,dly:P.filter(p=>(!p.deliv||p.deliv>t)&&p.due<t).length,ach:rev/(MT[i]*mo)*100,mAch:mt.dRev[i]/MT[i]*100,qAch:qt.dRev[i]/(MT[i]*3)*100,prod:sum(E,e=>e.ach)/E.length,bud:ex>0?cp(100-Math.max(0,ex/(BU[i]*mo)-.85)*250):null,mar:rev>0?cp((rev-ex)/rev*300):null,del:dl.length?ont/dl.length*100:null}})}
+const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0),inr=(a,b)=>a>=b[0]&&a<=b[1];
+const fm=v=>{const a=Math.abs(v),s=v<0?"−":"";return s+"₹"+(a>=1e7?(a/1e7).toFixed(2)+" Cr":a>=1e5?(a/1e5).toFixed(2)+" L":Math.round(a).toLocaleString("en-IN"))};
+const cp=(v,a=0,b=100)=>Math.max(a,Math.min(b,v));
+function calc(f,t){const R=[f,t],I=inv.filter(x=>inr(x.date,R)),X=exp.filter(x=>inr(x.date,R));
+ const rev=sum(I,x=>x.amt),ex=sum(X,x=>x.amt),inc=sum(pay.filter(p=>inr(p.date,R)),p=>p.amt),out=sum(X,x=>x.amt+x.gst);
+ const idt=new Set(inv.filter(x=>x.date<=t).map(x=>x.id)),outst=sum(inv.filter(x=>x.date<=t),x=>x.total)-sum(pay.filter(p=>p.date<=t&&idt.has(p.inv)),p=>p.amt);
+ const cash=OPEN+sum(pay.filter(p=>p.date<=t),p=>p.amt)-sum(exp.filter(x=>x.date<=t),x=>x.amt+x.gst);
+ const P=proj.filter(p=>p.start<=t),act=P.filter(p=>p.st>1&&(!p.deliv||p.deliv>t)).length,pen=P.filter(p=>p.st<=1&&!p.deliv).length,del=proj.filter(p=>p.deliv&&inr(p.deliv,R));
+ const ont=del.filter(p=>p.deliv<=p.due).length,days=diff(f,t)+1;
+ const dRev=D.map((_,i)=>sum(I.filter(x=>x.dept==i),x=>x.amt)),dExp=D.map((_,i)=>sum(X.filter(x=>x.dept==i),x=>x.amt));
+ const byC=CL.map(c=>sum(I.filter(x=>x.client==c),x=>x.amt));
+ const stg=ST.map((_,i)=>P.filter(p=>p.st==i&&(i<5?!p.deliv:p.deliv&&inr(p.deliv,R))).length);
+ return{f,t,days,I,rev,ex,net:rev-ex,inc,out,cash,outst,act,pen,comp:del.length,del,ont,dRev,dExp,byC,stg,emp:EMP,invTotal:sum(I,x=>x.total)}}
+const W0={growth:20,profit:25,delivery:20,collection:15,productivity:10,efficiency:10};
+const WL={growth:"Revenue growth",profit:"Profitability",delivery:"Project delivery",collection:"Client payment collection",productivity:"Employee productivity (hours vs estimate)",efficiency:"Department efficiency (budget adherence)"};
+let W={...W0};
+function health(f,t){const c=calc(f,t),pl=diff(f,t)+1,pc=calc(add(f,-pl),add(f,-1)),S={},N={};
+ if(pc.rev>0){const g=(c.rev/pc.rev-1)*100;S.growth=cp(50+g*2);N.growth=(g>=0?"+":"")+g.toFixed(1)+"% vs previous period"}
+ if(c.rev>0){const m=c.net/c.rev*100;S.profit=cp(m*3);N.profit="Margin "+m.toFixed(1)+"%"}
+ if(c.comp){S.delivery=c.ont/c.comp*100;N.delivery=c.ont+" of "+c.comp+" delivered on time"}
+ if(c.invTotal>0){const ids=new Set(c.I.map(x=>x.id)),r=sum(pay.filter(p=>p.date<=t&&ids.has(p.inv)),p=>p.amt);S.collection=cp(r/c.invTotal*100);N.collection=(r/c.invTotal*100).toFixed(0)+"% of invoiced amount collected"}
+ if(c.del.length){S.productivity=sum(c.del,p=>cp(p.est/p.act*100))/c.del.length;N.productivity="Estimated vs actual hours on "+c.del.length+" projects"}
+ if(c.ex>0){const mo=c.days/30.4;S.efficiency=sum(D,(_,i)=>cp(100-Math.max(0,c.dExp[i]/(BU[i]*mo)-.85)*250))/3;N.efficiency="Spend vs monthly department budgets"}
+ const ks=Object.keys(S),tw=sum(ks,k=>W[k]);let sc=null;if(ks.length&&tw>0)sc=sum(ks,k=>S[k]*W[k])/tw;
+ return{sc,S,N,tw,missing:Object.keys(W0).filter(k=>!(k in S))}}
+const RG=k=>{const m=T.slice(0,7);switch(k){case"today":return[T,T];case"7d":return[add(T,-6),T];case"month":return[m+"-01",T];case"lm":return["2026-11-01","2026-11-30"];case"qt":return["2026-10-01",T];case"yr":return["2026-01-01",T];case"py":return["2025-01-01","2025-12-31"];default:return[$("df").value||T,$("dt").value||T]}};
+const $=id=>document.getElementById(id),cs={};
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function buckets(f,t){const o=[];if(diff(f,t)<=62){for(let d=f;d<=t;d=add(d,1))o.push([d,d,+d.slice(8)+" "+MN[+d.slice(5,7)-1]])}
+ else{let y=+f.slice(0,4),m=+f.slice(5,7);while(`${y}-${pd(m)}-01`<=t){const a=`${y}-${pd(m)}-01`,b=add(m==12?`${y+1}-01-01`:`${y}-${pd(m+1)}-01`,-1);o.push([a<f?f:a,b>t?t:b,MN[m-1]+" "+String(y).slice(2)]);if(++m>12){m=1;y++}}}return o}
+function mk(id,type,data,opt={}){cs[id]&&cs[id].destroy();const st=getComputedStyle(document.documentElement),tx=st.getPropertyValue("--mu"),gd=st.getPropertyValue("--bd");
+ const sc=type=="doughnut"?{}:type=="radar"?{r:{min:0,max:100,ticks:{color:tx,backdropColor:"transparent",stepSize:25},grid:{color:gd},angleLines:{color:gd},pointLabels:{color:tx}}}:{x:{ticks:{color:tx,maxTicksLimit:10},grid:{display:false},stacked:opt.stack},y:{ticks:{color:tx,callback:v=>opt.pct?v+"%":fm(v)},grid:{color:gd},stacked:opt.stack,...(opt.y||{})}};
+ if(opt.h){sc.x={ticks:{color:tx,callback:v=>fm(v)},grid:{color:gd}};sc.y={ticks:{color:tx},grid:{display:false}}}
+ cs[id]=new Chart($(id),{type,data,options:{responsive:true,maintainAspectRatio:false,indexAxis:opt.h?"y":"x",animation:{duration:350},plugins:{legend:{display:data.datasets.length>1||type=="doughnut",labels:{color:tx,boxWidth:10}},tooltip:{callbacks:{label:c=>(c.dataset.label?c.dataset.label+": ":c.label+": ")+(type=="radar"?(c.parsed.r==null?"No data":c.parsed.r.toFixed(0)+"%"):opt.pct?c.parsed.y.toFixed(0)+"%":opt.cnt?c.parsed.y:fm(type=="doughnut"?c.parsed:opt.h?c.parsed.x:c.parsed.y))}}},scales:sc}})}
+const col=()=>{const s=getComputedStyle(document.documentElement),g=n=>s.getPropertyValue(n).trim();return{ac:g("--ac"),tl:g("--tl"),am:g("--am"),rd:g("--rd"),vi:g("--vi")}};
+let KS=[];
+function render(){const[f,t]=RG($("rg").value);if(f>t||t>T){$("sub").textContent="Choose a valid range: start must be on or before end, and not after today.";return}
+ const pl=diff(f,t)+1,c=calc(f,t),p=calc(add(f,-pl),add(f,-1)),h=health(f,t),hp=health(add(f,-pl),add(f,-1)),C=col();
+ $("sub").textContent=`${f} to ${t} · compared with the previous ${pl} day${pl>1?"s":""} · profit uses invoiced revenue excluding GST; cash uses actual receipts and payments`;
+ const K=[["Total revenue","💰",c.rev,p.rev,fm],["Total expenses","🧾",c.ex,p.ex,fm,1],["Net profit","📈",c.net,p.net,fm],["Cash balance","🏦",c.cash,p.cash,fm],["Outstanding client payments","⏳",c.outst,p.outst,fm,1],["Active projects","🛠",c.act,p.act,v=>v],["Completed projects","✅",c.comp,p.comp,v=>v],["Pending projects","🕒",c.pen,p.pen,v=>v],["Total employees","👥",c.emp,p.emp,v=>v],["Business health score","❤",h.sc,hp.sc,v=>v==null?"No data":v.toFixed(0)+" / 100"]];
+ $("kp").innerHTML=K.map(([l,i,v,pv,F,inv],ix)=>{let dl="",cl="fl";if(v!=null&&pv!=null){const d=Math.abs(pv)>0?(v-pv)/Math.abs(pv)*100:null;const x=l.startsWith("Business")?v-pv:d;if(x==null)dl="No previous data";else{const up=x>0.05,dn=x<-.05;cl=!up&&!dn?"fl":(up!=!!inv)?"up":"dn";dl=(up?"▲ ":dn?"▼ ":"– ")+Math.abs(x).toFixed(1)+(l.startsWith("Business")?" pts":"%")+" vs previous"}}else dl="No previous data";
+  return`<div class="card k" style="--kc:${KC[ix]}"><div class="t"><span>${l}</span><span>${i}</span></div><div class="v">${F(v)}</div><small class="${cl}">${dl}</small></div>`}).join("");
+ // health
+ $("hb").textContent=h.sc==null?"–":h.sc.toFixed(0);$("hd").textContent=h.sc==null?"Not enough data in this period":hp.sc==null?"No previous score":(h.sc>=hp.sc?"▲ ":"▼ ")+Math.abs(h.sc-hp.sc).toFixed(1)+" pts vs previous period";
+ const tw=h.tw;$("ht").innerHTML="<tr><th>Component</th><th>Score</th><th>Weight</th><th>Contribution</th><th>Basis</th></tr>"+Object.keys(W0).map(k=>{const s=h.S[k];return`<tr><td>${WL[k]}</td><td>${s==null?'<span class="tag m">No data</span>':s.toFixed(0)}</td><td><input class="wi" type="number" min="0" max="100" value="${W[k]}" data-k="${k}" aria-label="${WL[k]} weight"></td><td>${s==null||!tw?"–":(s*W[k]/tw).toFixed(1)}</td><td>${h.N[k]||"Excluded from the score"}</td></tr>`}).join("");
+ const pos=Object.keys(h.S).filter(k=>h.S[k]>=70),neg=Object.keys(h.S).filter(k=>h.S[k]<50),mv=Object.keys(h.S).filter(k=>k in hp.S).map(k=>[k,h.S[k]-hp.S[k]]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,2);
+ $("hf").innerHTML=pos.map(k=>`<span class="tag p">▲ ${WL[k].split(" (")[0]}</span>`).join("")+neg.map(k=>`<span class="tag n">▼ ${WL[k].split(" (")[0]}</span>`).join("")+h.missing.map(k=>`<span class="tag m">Missing: ${WL[k].split(" (")[0]}</span>`).join("")+(mv.length?`<div class="fl" style="margin-top:6px">Biggest changes: ${mv.map(([k,d])=>WL[k].split(" (")[0]+" "+(d>=0?"+":"")+d.toFixed(0)+" pts").join(", ")}</div>`:"");
+ const tl=[],tv=[];for(let i=5;i>=0;i--){const y=2026,m=12-i,a=`${y}-${pd(m)}-01`,b=m==12?T:add(`${y}-${pd(m+1)}-01`,-1);tl.push(MN[m-1]);tv.push(health(a,b).sc)}
+ mk("c_ht","line",{labels:tl,datasets:[{data:tv,borderColor:C.ac,backgroundColor:C.ac,tension:.3,spanGaps:false}]},{pct:1,y:{min:0,max:100}});
+ // charts
+ const B=buckets(f,t),bc=B.map(([a,b])=>calc(a,b)),L=B.map(b=>b[2]);
+ mk("c_re","bar",{labels:L,datasets:[{label:"Revenue",data:bc.map(x=>x.rev),backgroundColor:C.ac,borderRadius:4},{label:"Expenses",data:bc.map(x=>x.ex),backgroundColor:C.am,borderRadius:4}]});
+ mk("c_pl","line",{labels:L,datasets:[{label:"Net profit",data:bc.map(x=>x.net),borderColor:C.tl,backgroundColor:C.tl+"33",fill:true,tension:.3}]});
+ mk("c_cf","bar",{labels:L,datasets:[{label:"Net cash flow",data:bc.map(x=>x.inc-x.out),backgroundColor:bc.map(x=>x.inc-x.out>=0?C.tl:C.rd),borderRadius:4}]});
+ const dc=DC;
+ c.ex>0?mk("c_de","doughnut",{labels:D,datasets:[{data:c.dExp,backgroundColor:dc,borderWidth:0}]}):mk("c_de","doughnut",{labels:["No expenses in range"],datasets:[{data:[1],backgroundColor:["#8995a733"],borderWidth:0}]});
+ mk("c_ps","doughnut",{labels:ST,datasets:[{data:c.stg,backgroundColor:[C.vi,C.am,C.ac,C.tl,"#e879c9","#6ee7a0"],borderWidth:0}]});
+ const ci=c.byC.map((v,i)=>[CL[i],v]).sort((a,b)=>b[1]-a[1]);
+ mk("c_rc","bar",{labels:ci.map(x=>x[0]),datasets:[{data:ci.map(x=>x[1]),backgroundColor:C.ac,borderRadius:4}]},{h:1});
+ mk("c_dp","bar",{labels:D,datasets:[{data:c.dRev.map((v,i)=>v/(MT[i]*c.days/30.4)*100),backgroundColor:dc,borderRadius:4}]},{pct:1});
+ mk("c_pd","bar",{labels:L,datasets:[{label:"On time",data:bc.map(x=>x.ont),backgroundColor:C.tl},{label:"Late",data:bc.map(x=>x.comp-x.ont),backgroundColor:C.rd}]},{stack:1,cnt:1,y:{ticks:{stepSize:1,color:"#8995a7"}}});
+
+ const DS=deptStats(f,t),SC=[C.vi,C.am,C.ac,C.tl,"#e879c9","#6ee7a0"],br=(l,v)=>`<small class="fl">${l} · ${v==null?"No data":Math.round(v)+"%"}</small><div class="bar"><i style="width:${cp(v||0)}%"></i></div>`,mx=(l,v,k="")=>`<div><small>${l}</small><b class="${k}">${v}</b></div>`;
+ $("dg").innerHTML=DS.map(d=>{const col=DC[d.i],a=Math.round(d.ach);return`<div class="card dc" style="--dc:${col}"><div class="dh"><svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--sf2)" stroke-width="3.5"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="${cp(a)} 100" transform="rotate(-90 18 18)"/><text x="18" y="20.5" text-anchor="middle" font-size="8" font-weight="700" fill="currentColor">${a}%</text></svg><div><h3>${d.n}</h3><small class="fl">Head: ${HD[d.i]} · ${d.ne} employees<br>Revenue against period target</small></div></div><div class="ms">${mx("Revenue",fm(d.rev))}${mx("Expenses",fm(d.ex))}${mx("Profit",fm(d.pf),d.pf>=0?"up":"dn")}</div><div class="ms" style="grid-template-columns:repeat(4,1fr)">${mx("Active",d.act)}${mx("Completed",d.comp)}${mx("Pending",d.pen)}${mx("Delayed",d.dly,d.dly?"dn":"")}</div>${br("Monthly target, month to date",d.mAch)}${br("Quarterly target, quarter to date",d.qAch)}${br("Employee productivity",d.prod)}</div>`}).join("");
+ mk("c_dc","bar",{labels:D,datasets:[{label:"Revenue",data:DS.map(d=>d.rev),backgroundColor:C.ac,borderRadius:5},{label:"Expenses",data:DS.map(d=>d.ex),backgroundColor:C.am,borderRadius:5},{label:"Profit",data:DS.map(d=>d.pf),backgroundColor:C.tl,borderRadius:5}]});
+ mk("c_dr","radar",{labels:["Target achievement","Profitability","On-time delivery","Budget adherence","Productivity"],datasets:DS.map(d=>({label:d.n,data:[cp(d.ach),d.mar,d.del,d.bud,cp(d.prod)],borderColor:DC[d.i],backgroundColor:DC[d.i]+"30",pointBackgroundColor:DC[d.i],spanGaps:true}))});
+ mk("c_dt","bar",{labels:L,datasets:DS.map(d=>({label:d.n,data:bc.map(x=>x.dRev[d.i]),backgroundColor:DC[d.i]}))},{stack:1});
+ mk("c_dps","bar",{labels:D,datasets:ST.map((s,k)=>({label:s,backgroundColor:SC[k],data:D.map((_,i)=>proj.filter(p=>p.dept==i&&p.start<=t&&p.st==k&&(k<5?!p.deliv:p.deliv&&inr(p.deliv,[f,t]))).length)}))},{stack:1,cnt:1,y:{ticks:{stepSize:1,color:"#8995a7"}}});
+ const CT=["Payroll","Rent","Cloud services","Software","Marketing","Equipment"],XR=exp.filter(x=>inr(x.date,[f,t]));
+ mk("c_dx","bar",{labels:CT,datasets:D.map((nm,i)=>({label:nm,backgroundColor:DC[i],data:CT.map(k=>sum(XR.filter(x=>x.cat==k&&x.dept==i),x=>x.amt))}))},{stack:1});
+ const ES=EM.map(e=>({e,...empStat(e,c.days)}));
+ mk("c_dh","bar",{labels:ES.map(x=>x.e.n.split(" ")[0]),datasets:[{label:"Hours logged",data:ES.map(x=>x.h),backgroundColor:ES.map(x=>DC[x.e.d]),borderRadius:5}]},{cnt:1,y:{ticks:{color:"#8995a7"}}});
+ $("tm").innerHTML="<tr><th>Employee</th><th>Department</th><th>Role</th><th>Hours</th><th>Overtime</th><th>Tasks done</th><th>Target achievement</th></tr>"+ES.map(x=>`<tr><td>${x.e.n}</td><td><span style="color:${DC[x.e.d]}">●</span> ${D[x.e.d]}</td><td>${x.e.r}</td><td>${x.h}</td><td>${x.ot}</td><td>${x.tasks}</td><td><span class="pb"><i style="width:${cp(x.ach)}%;background:${DC[x.e.d]}"></i></span> ${Math.round(x.ach)}%</td></tr>`).join("");
+ // activity
+ const ev=[...inv.map(x=>[x.date,"Invoice "+x.id+" generated",x.client+" · "+fm(x.total)]),...pay.map(x=>[x.date,"Payment received for "+x.inv,fm(x.amt)]),...exp.map(x=>[x.date,"Expense recorded: "+x.cat,D[x.dept]+" · "+fm(x.amt+x.gst)])].filter(e=>e[0]<=t).sort((a,b)=>b[0].localeCompare(a[0])).slice(0,6);
+ $("ra").innerHTML=ev.length?ev.map(e=>`<div>${e[1]}<small>${e[2]} · ${e[0]}</small></div>`).join(""):'<div class="fl">No activity in this range yet. Record an invoice or expense to see it here.</div>'}
+// notifications
+function alerts(){const A=[],ids=n=>inv.filter(x=>x.id==n)[0];
+ const od=inv.filter(x=>x.due<T&&x.total-sum(pay.filter(p=>p.inv==x.id),p=>p.amt)>1);
+ if(od.length)A.push([od.length+" overdue invoice"+(od.length>1?"s":""),fm(sum(od,x=>x.total-sum(pay.filter(p=>p.inv==x.id),p=>p.amt)))+" outstanding past due date"]);
+ const dl=proj.filter(p=>!p.deliv&&p.due<T);if(dl.length)A.push([dl.length+" delayed project"+(dl.length>1?"s":""),dl.slice(0,3).map(p=>p.name).join(", ")]);
+ const m=T.slice(0,7)+"-01",c=calc(m,T);D.forEach((d,i)=>{if(c.dExp[i]>BU[i]*.9)A.push([d+" near budget",fm(c.dExp[i])+" spent of "+fm(BU[i])+" monthly budget"])});return A}
+function notif(){const A=alerts();$("bn").textContent=A.length||"";$("bn").style.display=A.length?"":"none";$("np").innerHTML=A.length?A.map(a=>`<div>${a[0]}<small>${a[1]}</small></div>`).join(""):'<div class="fl">Nothing needs attention.</div>'}
+// search
+$("q").oninput=e=>{const s=e.target.value.trim().toLowerCase(),r=$("qr");if(s.length<2){r.classList.remove("on");return}
+ const o=[];CL.filter(c=>c.toLowerCase().includes(s)).forEach(c=>o.push(["Client",c,fm(sum(inv.filter(x=>x.client==c),x=>x.amt))+" invoiced"]));
+ proj.filter(p=>(p.name+p.client+p.id).toLowerCase().includes(s)).slice(0,5).forEach(p=>o.push(["Project",p.name,p.client+" · "+ST[p.st]]));
+ inv.filter(x=>(x.id+x.client).toLowerCase().includes(s)).slice(-4).forEach(x=>o.push(["Invoice",x.id,x.client+" · "+fm(x.total)]));
+ r.innerHTML=o.length?o.slice(0,9).map(x=>`<div><b>${x[1]}</b> <span class="tag">${x[0]}</span><small>${x[2]}</small></div>`).join(""):'<div class="fl">No matches.</div>';r.classList.add("on")};
+const pops=[["bell","np"],["q","qr"]];$("bell").onclick=e=>{e.stopPropagation();$("np").classList.toggle("on")};
+document.onclick=e=>{if(!e.target.closest(".sw"))document.querySelectorAll(".pop").forEach(p=>p.classList.remove("on"))};
+// nav
+const NAV=["Overview","Finance","Projects","Departments","Clients","Suppliers","Employees & HR","Assets & Resources","Reports & Analytics","AI Business Analyst","Notifications","Settings"],GL=["⌂","₹","▦","◫","☍","⛟","☺","▣","◔","✦","♢","⚙"];
+$("nav").innerHTML=NAV.map((n,i)=>`<button class="nv${i?"":" on"}" data-i="${i}"><i>${GL[i]}</i><span class="lb">${n}</span></button>`).join("");
+function go(i){if(i==3){i=0;setTimeout(()=>$("dsec").scrollIntoView({behavior:"smooth"}),80)}document.querySelectorAll(".nv[data-i]").forEach(b=>b.classList.toggle("on",+b.dataset.i==i));$("bc").textContent=NAV[i];$("ov").style.display=i?"none":"";$("em").style.display=i?"":"none";$("et").textContent=NAV[i];$("side").classList.remove("m");if(!i)render()}
+$("nav").onclick=e=>{const b=e.target.closest(".nv");if(b)go(+b.dataset.i)};$("eb").onclick=()=>go(0);
+$("col").onclick=()=>$("side").classList.toggle("c");$("mb").onclick=()=>$("side").classList.toggle("m");
+if(innerWidth<=760)$("mb").style.display="";
+$("rg").onchange=()=>{$("cus").style.display=$("rg").value=="cu"?"":"none";render()};$("df").onchange=$("dt").onchange=render;
+$("th").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme=="light"?"dark":"light";render()};
+$("ht").onchange=e=>{const k=e.target.dataset.k;if(k){W[k]=Math.max(0,+e.target.value||0);render()}};
+notif();render();
+</script></body></html>
